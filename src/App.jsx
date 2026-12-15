@@ -6,6 +6,18 @@ function Home() {
       <h1>Welcome to CookieYes Demo</h1>
       <p>This is a demo website for testing cookie consent.</p>
       <Link to="/about" className="btn">Learn More</Link>
+
+      <h2 style={{ marginTop: "40px" }}>Demo Video</h2>
+      <p>This YouTube embed sets third-party cookies, so CookieYes can detect and block it.</p>
+      <div style={{ position: "relative", paddingBottom: "56.25%", height: 0, maxWidth: "720px" }}>
+        <iframe
+          src="https://www.youtube.com/embed/aqz-KE-bpKQ"
+          title="Demo video"
+          style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "100%", border: 0 }}
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowFullScreen
+        ></iframe>
+      </div>
     </div>
   );
 }
