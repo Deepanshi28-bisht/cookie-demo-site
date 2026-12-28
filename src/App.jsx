@@ -67,6 +67,12 @@ export default function App() {
 
       <footer>
         <p>© 2026 CookieYes Demo Website</p>
+        <p className="footer-links">
+          {/* Plain <a>: cookie-policy.html is a file in public/, not a React route */}
+          <a href="/cookie-policy.html">Cookie Policy</a>
+          {/* banner.js reopens the consent choices for any data-cky-revisit element */}
+          <button type="button" data-cky-revisit>Cookie settings</button>
+        </p>
       </footer>
     </>
   );

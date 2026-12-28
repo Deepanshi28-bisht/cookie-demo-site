@@ -79,3 +79,23 @@ footer {
   padding: 25px;
   text-align: center;
 }
+.footer-links {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+  margin: 8px 0 0;
+}
+
+.footer-links a {
+  color: #fff;
+}
+
+.footer-links button {
+  background: none;
+  border: 1px solid #fff;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
